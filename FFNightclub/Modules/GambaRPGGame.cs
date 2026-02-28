@@ -4,6 +4,7 @@ using Dalamud.Interface.Utility;
 using Dalamud.Logging;
 using Dalamud.Logging.Internal;
 using Dalamud.Plugin.Services;
+using ECommons.Automation;
 using FFNightclub.Config;
 using FFNightclub.Models;
 using FFNightClub;
@@ -134,7 +135,7 @@ namespace FFNightClub.Modules
 
             if (QueuedMessages.Count > 0)
             {
-                FFNightClub.Chat.SendMessage(QueuedMessages[0]);
+                Chat.SendMessage(QueuedMessages[0]);
                 QueuedMessages.RemoveAt(0);
             }
         }

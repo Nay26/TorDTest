@@ -11,6 +11,8 @@ using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using ECommons;
+using ECommons.Automation;
 
 namespace FFNightClub.Modules
 {
@@ -217,7 +219,7 @@ namespace FFNightClub.Modules
             DrawResults();
             if (QueuedMessages.Count > 0)
             {
-                FFNightClub.Chat.SendMessage(QueuedMessages[0]);
+                Chat.SendMessage(QueuedMessages[0]);
                 QueuedMessages.RemoveAt(0);
             }
             DrawPlayers();

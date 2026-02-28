@@ -42,7 +42,7 @@ namespace FFNightClub
             WindowSystem = new WindowSystem(Name);
             MainWindow = new MainWindow(this) { IsOpen = false };
             MainWindow.Config = PluginInterface.GetPluginConfig() as Configuration ?? new Configuration();
-            Chat = new Chat();
+            Chat = new Chat(SigScanner);
             MainWindow.Config.Initialize(PluginInterface);
             WindowSystem.AddWindow(MainWindow);
             MainWindow.Initialize();
